@@ -49,10 +49,10 @@ I joined **Cupra Kiro Race Co.** for the **2026 Tokyo E-Prix weekend**. In **Rou
 
 <sub>Podium photo via <a href="https://kiroraceco.com/latest/cupra-kiro-tames-tokyo-with-dan-ticktum-triumph">Cupra Kiro Race Co.</a> Trophy rendered from a supplied Formula E 3D model.</sub>
 
-### GitHub activity · Formula E GEN4
+### Work GitHub activity
 
-<img src="./assets/github-painter-gen4.svg" width="100%" alt="Formula E GEN4 lettering drawn in copper and lime on a contribution-style grid">
+<a href="https://github.com/TomComrie-Kiro?tab=overview"><img src="./assets/contributions-tomcomrie-kiro.svg" width="100%" alt="Public contribution calendar for my work account, @TomComrie-Kiro"></a>
 
-Pixel art made with [GitHub Painter](https://github-painter.vercel.app/). [See my live GitHub contribution calendar](https://github.com/TomComrie#contribution-activity).
+This snapshot shows the activity GitHub displays publicly for my work account. [View the live contribution graph on @TomComrie-Kiro](https://github.com/TomComrie-Kiro?tab=overview).
 
-<sub>Formula E lockup via <a href="https://www.fiaformulae.com/en/formula-e-gen4-unleashed">Formula E</a>. Banner footage via <a href="https://kiroraceco.com/">Cupra Kiro Race Co.</a></sub>
+<sub>Banner footage via <a href="https://kiroraceco.com/">Cupra Kiro Race Co.</a></sub>
