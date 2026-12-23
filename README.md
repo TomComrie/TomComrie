@@ -22,6 +22,14 @@ I work across the stack, from web interfaces and backend tooling to containerise
 | **[Split Keyboard](https://github.com/TomComrie/split-keyboard)** | A wireless split keyboard design with motorised faders, touchscreens and per-key RGB. The repo documents the layout, PCB design and simulation. | `KiCad` · `Python` |
 | **[comr.ie](https://github.com/TomComrie/comr.ie)** | The source behind my personal site and portfolio. | `TypeScript` · `Next.js` · `Tailwind CSS` |
 
+### Race wins with CUPRA KIRO
+
+![Tokyo E-Prix, Season 12, Race 1: P1 for Dan Ticktum on 25 July 2026, alongside a 3D render of the winner’s trophy](./assets/tokyo-2026-p1.png)
+
+I joined CUPRA KIRO for the **2026 Tokyo E-Prix weekend**. In Race 1, **Dan Ticktum took P1** with a pass for the lead on the final lap. [Read the team’s race report](https://kiroraceco.com/latest/cupra-kiro-tames-tokyo-with-dan-ticktum-triumph).
+
+<sub>Trophy render modelled from CUPRA KIRO’s podium photograph.</sub>
+
 ### Background
 
 Before Formula E, I worked in automotive software engineering at **ETAS**. My background also includes studying **Computer Science at the University of York** and serving as **Team Principal of York Formula Student**.
