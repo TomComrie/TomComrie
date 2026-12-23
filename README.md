@@ -1,4 +1,7 @@
-![Tom Comrie, Software Engineer, alongside a three-quarter render of the CUPRA KIRO GEN4 Formula E car](./assets/profile-banner.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.png">
+  <img src="./assets/profile-banner.gif" alt="Tom Comrie, Software Engineer, alongside CUPRA KIRO Formula E footage">
+</picture>
 
 # Tom Comrie
 
@@ -34,4 +37,4 @@ I joined **Cupra Kiro Race Co.** for the **2026 Tokyo E-Prix weekend**. In **Rou
 
 Before Formula E, I worked in automotive software engineering at **ETAS**. My background also includes studying **Computer Science at the University of York** and serving as **Team Principal of York Formula Student**.
 
-<sub>Banner render via <a href="https://www.seatcupra.net/wp-content/uploads/2026/10/CUPRA-Kiro-Gen4.jpg">SEATCupra.net</a>.</sub>
+<sub>Banner footage: <a href="https://kiroraceco.com/">Cupra Kiro Race Co.</a></sub>
