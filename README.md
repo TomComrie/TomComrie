@@ -27,11 +27,14 @@ I work across the stack, from web interfaces and backend tooling to containerise
 
 ### Race wins with Cupra Kiro
 
-![Japanese flag and Tokyo E-Prix, Season 12, Round 14: P1 for Dan Ticktum on 25 July 2026, alongside a 3D render of the winner’s trophy](./assets/tokyo-2026-p1.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tokyo-2026-p1.png">
+  <img src="./assets/tokyo-2026-p1.gif" alt="Tokyo E-Prix, Season 12, Round 14: Dan Ticktum’s winner’s trophy rotates in front of the Cupra Kiro Race Co. team podium photo">
+</picture>
 
 I joined **Cupra Kiro Race Co.** for the **2026 Tokyo E-Prix weekend**. In **Round 14**, **Dan Ticktum took P1** with a pass for the lead on the final lap. [Read the team’s race report](https://kiroraceco.com/latest/cupra-kiro-tames-tokyo-with-dan-ticktum-triumph).
 
-<sub>Trophy render modelled from CUPRA KIRO’s podium photograph.</sub>
+<sub>Podium photo via <a href="https://kiroraceco.com/latest/cupra-kiro-tames-tokyo-with-dan-ticktum-triumph">Cupra Kiro Race Co.</a> Trophy rendered from a supplied Formula E 3D model.</sub>
 
 ### Background
 
