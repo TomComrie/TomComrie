@@ -2,7 +2,7 @@
 
 # Tom Comrie
 
-**Software Engineer at [CUPRA KIRO Race Co.](https://kiroraceco.com/) — FIA Formula E World Championship.**
+**Software Engineer at [Cupra Kiro Race Co.](https://kiroraceco.com/) — FIA Formula E World Championship.**
 
 Silverstone, UK · [Portfolio](https://comr.ie/) · [Email](mailto:dev@comr.ie) · [Formula E team profile](https://www.fiaformulae.com/en/teams/cupra-kiro)
 
@@ -22,11 +22,11 @@ I work across the stack, from web interfaces and backend tooling to containerise
 | **[Split Keyboard](https://github.com/TomComrie/split-keyboard)** | A wireless split keyboard design with motorised faders, touchscreens and per-key RGB. The repo documents the layout, PCB design and simulation. | `KiCad` · `Python` |
 | **[comr.ie](https://github.com/TomComrie/comr.ie)** | The source behind my personal site and portfolio. | `TypeScript` · `Next.js` · `Tailwind CSS` |
 
-### Race wins with CUPRA KIRO
+### Race wins with Cupra Kiro
 
-![Tokyo E-Prix, Season 12, Race 1: P1 for Dan Ticktum on 25 July 2026, alongside a 3D render of the winner’s trophy](./assets/tokyo-2026-p1.png)
+![Japanese flag and Tokyo E-Prix, Season 12, Round 14: P1 for Dan Ticktum on 25 July 2026, alongside a 3D render of the winner’s trophy](./assets/tokyo-2026-p1.png)
 
-I joined CUPRA KIRO for the **2026 Tokyo E-Prix weekend**. In Race 1, **Dan Ticktum took P1** with a pass for the lead on the final lap. [Read the team’s race report](https://kiroraceco.com/latest/cupra-kiro-tames-tokyo-with-dan-ticktum-triumph).
+I joined **Cupra Kiro Race Co.** for the **2026 Tokyo E-Prix weekend**. In **Round 14**, **Dan Ticktum took P1** with a pass for the lead on the final lap. [Read the team’s race report](https://kiroraceco.com/latest/cupra-kiro-tames-tokyo-with-dan-ticktum-triumph).
 
 <sub>Trophy render modelled from CUPRA KIRO’s podium photograph.</sub>
 
