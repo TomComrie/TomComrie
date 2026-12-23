@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.png">
-  <img src="./assets/profile-banner.gif" alt="Tom Comrie, Software Engineer, alongside CUPRA KIRO Formula E footage">
+  <img src="./assets/profile-banner.gif" width="100%" alt="Tom Comrie, Software Engineer, alongside CUPRA KIRO Formula E footage">
 </picture>
 
 # Tom Comrie
@@ -9,14 +9,30 @@
 
 Silverstone, UK · [Portfolio](https://comr.ie/) · [Email](mailto:dev@comr.ie) · [Formula E team profile](https://www.fiaformulae.com/en/teams/cupra-kiro)
 
-I work across the stack, from web interfaces and backend tooling to containerised deployments and CI/CD. I’m especially drawn to projects where software meets hardware, whether that’s automotive engineering or designing a keyboard from the PCB up.
+**Work GitHub:** [@TomComrie-Kiro](https://github.com/TomComrie-Kiro)
+
+I work across the stack, from web interfaces and backend tooling to containerised deployments and CI/CD. The projects I’m most drawn to connect software with something physical, whether that’s a race car or a keyboard I’m designing from the PCB up.
+
+### Engineering background
+
+<img src="./assets/engineering-background.jpg" width="100%" alt="Cupra Kiro’s GEN4 Formula E car at Madrid testing and a York Formula Student car in the pit lane">
+
+- **Cupra Kiro Race Co. · Formula E** — I joined as a Software Engineer at the 2026 Tokyo E-Prix weekend. The role brings my automotive software background into professional motorsport. The projects below are from my personal account.
+- **ETAS · Automotive software engineering** — Before Formula E, I worked in automotive software at ETAS. That experience is part of why I’m interested in how software fits into larger engineering systems, not just how it works in isolation.
+- **University of York · Computer Science and Formula Student** — I studied Computer Science and served as Team Principal of [York Formula Student](https://www.yorkformulastudent.com/). Leading the team gave me a perspective beyond code: the handoffs between people and disciplines matter as much as the individual parts.
+
+<sub>Photos: <a href="https://kiroraceco.com/latest/cupra-kiro-concludes-gen4-formula-e-testing-in-madrid">Cupra Kiro Race Co.</a> and <a href="https://www.yorkformulastudent.com/">York Formula Student</a>.</sub>
 
 ### Full-stack experience
 
-- **Web:** `TypeScript`, `Next.js`, `Tailwind CSS`
-- **Backend, systems & tooling:** `Python`, `Rust`, `Swift`
-- **Containers & orchestration:** `Docker`, `Kubernetes`
-- **CI/CD:** `Jenkins`, `GitHub Actions`
+<img src="./assets/full-stack.svg" width="100%" alt="TypeScript, Next.js, Tailwind CSS, Python, Rust, Swift, Docker, Kubernetes, Jenkins and GitHub Actions">
+
+- **Web interfaces** — TypeScript for application code, Next.js for the web stack, and Tailwind CSS for UI styling. My [portfolio source](https://github.com/TomComrie/comr.ie) is a public example of this stack.
+- **Backend, systems and tooling** — Python for backend tooling and automation, with experience in Rust and Swift for systems and native development.
+- **Containers and orchestration** — Docker to package and run services consistently; Kubernetes to deploy and manage containerised workloads.
+- **CI/CD** — Jenkins and GitHub Actions for automating builds, tests and delivery.
+
+<sub>Technology icons from <a href="https://simpleicons.org/">Simple Icons</a>.</sub>
 
 ### Selected projects
 
@@ -36,8 +52,10 @@ I joined **Cupra Kiro Race Co.** for the **2026 Tokyo E-Prix weekend**. In **Rou
 
 <sub>Podium photo via <a href="https://kiroraceco.com/latest/cupra-kiro-tames-tokyo-with-dan-ticktum-triumph">Cupra Kiro Race Co.</a> Trophy rendered from a supplied Formula E 3D model.</sub>
 
-### Background
+### GitHub activity · Formula E GEN4
 
-Before Formula E, I worked in automotive software engineering at **ETAS**. My background also includes studying **Computer Science at the University of York** and serving as **Team Principal of York Formula Student**.
+<a href="https://github.com/TomComrie#contribution-activity"><img src="./assets/contributions-gen4.svg" width="100%" alt="Formula E GEN4–branded snapshot of Tom Comrie’s publicly visible GitHub contribution calendar"></a>
 
-<sub>Banner footage: <a href="https://kiroraceco.com/">Cupra Kiro Race Co.</a></sub>
+The card is a snapshot of my personal account’s publicly visible activity. [See the live GitHub calendar](https://github.com/TomComrie#contribution-activity).
+
+<sub>Formula E lockup via <a href="https://www.fiaformulae.com/en/formula-e-gen4-unleashed">Formula E</a>. Banner footage via <a href="https://kiroraceco.com/">Cupra Kiro Race Co.</a></sub>
