@@ -13,15 +13,12 @@ Silverstone, UK · [Portfolio](https://comr.ie/) · [Email](mailto:dev@comr.ie) 
 
 I work across the stack, from web interfaces and backend tooling to containerised deployments and CI/CD. The projects I’m most drawn to connect software with something physical, whether that’s a race car or a keyboard I’m designing from the PCB up.
 
-### Engineering background
+### Background and prior experience
 
-<img src="./assets/engineering-background-trackside.jpg" width="100%" alt="Cupra Kiro’s GEN4 Formula E car at Madrid testing and the York Formula Student car driving on wet tarmac">
+- **ETAS · Automotive software engineering** — Before Formula E, I worked in automotive software at ETAS. That experience taught me to think about how software fits into a larger engineering system.
+- **University of York · Computer Science and Formula Student** — I studied Computer Science and served as Team Principal of [York Formula Student](https://www.yorkformulastudent.com/). Leading the team taught me how much the handoffs between engineering disciplines matter.
 
-- **Cupra Kiro Race Co. · Formula E** — I joined as a Software Engineer at the 2026 Tokyo E-Prix weekend. The role brings my automotive software background into professional motorsport. The projects below are from my personal account.
-- **ETAS · Automotive software engineering** — Before Formula E, I worked in automotive software at ETAS. That experience is part of why I’m interested in how software fits into larger engineering systems, not just how it works in isolation.
-- **University of York · Computer Science and Formula Student** — I studied Computer Science and served as Team Principal of [York Formula Student](https://www.yorkformulastudent.com/). Leading the team gave me a perspective beyond code: the handoffs between people and disciplines matter as much as the individual parts.
-
-<sub>GEN4 photo via <a href="https://kiroraceco.com/latest/cupra-kiro-concludes-gen4-formula-e-testing-in-madrid">Cupra Kiro Race Co.</a>. York Formula Student photo supplied by Tom Comrie.</sub>
+<img src="./assets/york-formula-student-trackside.jpg" width="100%" alt="York Formula Student’s purple number 13 car driving on wet tarmac">
 
 ### Full-stack experience
 
@@ -54,8 +51,8 @@ I joined **Cupra Kiro Race Co.** for the **2026 Tokyo E-Prix weekend**. In **Rou
 
 ### GitHub activity · Formula E GEN4
 
-<a href="https://github.com/TomComrie#contribution-activity"><img src="./assets/contributions-gen4.svg" width="100%" alt="Formula E GEN4–branded snapshot of Tom Comrie’s publicly visible GitHub contribution calendar"></a>
+<img src="./assets/github-painter-gen4.svg" width="100%" alt="Formula E GEN4 lettering drawn in copper and lime on a contribution-style grid">
 
-The card is a snapshot of my personal account’s publicly visible activity. [See the live GitHub calendar](https://github.com/TomComrie#contribution-activity).
+Pixel art made with [GitHub Painter](https://github-painter.vercel.app/). [See my live GitHub contribution calendar](https://github.com/TomComrie#contribution-activity).
 
 <sub>Formula E lockup via <a href="https://www.fiaformulae.com/en/formula-e-gen4-unleashed">Formula E</a>. Banner footage via <a href="https://kiroraceco.com/">Cupra Kiro Race Co.</a></sub>
