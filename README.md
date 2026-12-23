@@ -28,8 +28,8 @@ I work across the stack, from web interfaces and backend tooling to containerise
 ### Race wins with Cupra Kiro
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tokyo-2026-p1.png">
-  <img src="./assets/tokyo-2026-p1.gif" alt="Tokyo E-Prix, Season 12, Round 14: rotating winner’s trophy, P1 result for Dan Ticktum, and the Cupra Kiro Race Co. team on the podium">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tokyo-round-14-three-panel.png">
+  <img src="./assets/tokyo-round-14-three-panel.gif" alt="Tokyo E-Prix, Season 12, Round 14: rotating winner’s trophy, P1 result for Dan Ticktum, and the Cupra Kiro Race Co. team on the podium">
 </picture>
 
 I joined **Cupra Kiro Race Co.** for the **2026 Tokyo E-Prix weekend**. In **Round 14**, **Dan Ticktum took P1** with a pass for the lead on the final lap. [Read the team’s race report](https://kiroraceco.com/latest/cupra-kiro-tames-tokyo-with-dan-ticktum-triumph).
