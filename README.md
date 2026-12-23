@@ -15,13 +15,13 @@ I work across the stack, from web interfaces and backend tooling to containerise
 
 ### Engineering background
 
-<img src="./assets/engineering-background.jpg" width="100%" alt="Cupra Kiro’s GEN4 Formula E car at Madrid testing and a York Formula Student car in the pit lane">
+<img src="./assets/engineering-background-trackside.jpg" width="100%" alt="Cupra Kiro’s GEN4 Formula E car at Madrid testing and the York Formula Student car driving on wet tarmac">
 
 - **Cupra Kiro Race Co. · Formula E** — I joined as a Software Engineer at the 2026 Tokyo E-Prix weekend. The role brings my automotive software background into professional motorsport. The projects below are from my personal account.
 - **ETAS · Automotive software engineering** — Before Formula E, I worked in automotive software at ETAS. That experience is part of why I’m interested in how software fits into larger engineering systems, not just how it works in isolation.
 - **University of York · Computer Science and Formula Student** — I studied Computer Science and served as Team Principal of [York Formula Student](https://www.yorkformulastudent.com/). Leading the team gave me a perspective beyond code: the handoffs between people and disciplines matter as much as the individual parts.
 
-<sub>Photos: <a href="https://kiroraceco.com/latest/cupra-kiro-concludes-gen4-formula-e-testing-in-madrid">Cupra Kiro Race Co.</a> and <a href="https://www.yorkformulastudent.com/">York Formula Student</a>.</sub>
+<sub>GEN4 photo via <a href="https://kiroraceco.com/latest/cupra-kiro-concludes-gen4-formula-e-testing-in-madrid">Cupra Kiro Race Co.</a>. York Formula Student photo supplied by Tom Comrie.</sub>
 
 ### Full-stack experience
 
