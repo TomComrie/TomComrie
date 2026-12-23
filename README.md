@@ -51,8 +51,8 @@ I joined **Cupra Kiro Race Co.** for the **2026 Tokyo E-Prix weekend**. In **Rou
 
 ### Work GitHub activity
 
-<a href="https://github.com/TomComrie-Kiro?tab=overview"><img src="./assets/contributions-tomcomrie-kiro.svg" width="100%" alt="Public contribution calendar for my work account, @TomComrie-Kiro"></a>
+<a href="https://github.com/TomComrie-Kiro?tab=overview"><img src="./assets/contributions-tomcomrie-kiro-gen4.svg" width="100%" alt="Formula E GEN4–styled contribution calendar and past-year total for my work account, @TomComrie-Kiro"></a>
 
-This snapshot shows the activity GitHub displays publicly for my work account. [View the live contribution graph on @TomComrie-Kiro](https://github.com/TomComrie-Kiro?tab=overview).
+The counter shows GitHub’s reported total for the past year at the time of this snapshot. [View the live contribution graph on @TomComrie-Kiro](https://github.com/TomComrie-Kiro?tab=overview).
 
-<sub>Banner footage via <a href="https://kiroraceco.com/">Cupra Kiro Race Co.</a></sub>
+<sub>Formula E lockup via <a href="https://www.fiaformulae.com/en/formula-e-gen4-unleashed">Formula E</a>. Banner footage via <a href="https://kiroraceco.com/">Cupra Kiro Race Co.</a></sub>
