@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="264" viewBox="0 0 1040 264" role="img" aria-labelledby="title desc">
+  <title id="title">Tom Comrie — Software Engineer</title>
+  <desc id="desc">A carbon-black portfolio banner with copper and lime accents and line art of an open-wheel race car.</desc>
+  <defs>
+    <linearGradient id="carbon" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#090a0d"/>
+      <stop offset="1" stop-color="#171a20"/>
+    </linearGradient>
+    <linearGradient id="speed">
+      <stop stop-color="#e5f341" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e5f341" stop-opacity=".55"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#c0c6d1" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1038" height="262" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#carbon)" d="M0 0h1040v264H0z"/>
+    <path fill="url(#grid)" d="M600 0h440v264H535z"/>
+    <path d="M790 0 679 264m214-264L782 264m214-264L885 264" stroke="#d39572" stroke-opacity=".13" fill="none"/>
+    <path d="M605 201h373m-395 10h327m-301 10h351" stroke="url(#speed)" stroke-width="2" fill="none"/>
+    <path d="M50 47h27" stroke="#e5f341" stroke-width="3" stroke-linecap="round"/>
+    <text x="91" y="52" fill="#e5f341" font-family="SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="3">FORMULA E / SILVERSTONE</text>
+    <text x="48" y="123" fill="#f1eee8" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="800" letter-spacing="1">TOM COMRIE</text>
+    <text x="51" y="160" fill="#d39572" font-family="SFMono-Regular,Consolas,monospace" font-size="18" letter-spacing="3">SOFTWARE ENGINEER</text>
+    <path d="M51 191h413" stroke="#353941"/>
+    <text x="51" y="216" fill="#abaeb6" font-family="SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="2">AUTOMOTIVE / WEB / HARDWARE</text>
+    <g transform="translate(572 70)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 103 49 86l52-3 50-23 54 3 44 18 98 2 38 13 45 2-7 13-43 9-86 1-58 6-95 1-77-3-41-9Z" fill="#111317" stroke="#d39572" stroke-width="2"/>
+      <path d="m59 85-5-28 42-1 10 23m-67-23h72m43 6 18-19 24 1 26 21m-61-8 19-4 20 4m-13-13 4-17 22 4 27 43m-90 16 95-1 59 4m35 5 61 1m-105 2 32-5 41 10M47 114l32 2m65 3 126-4" fill="none" stroke="#d39572" stroke-width="2"/>
+      <path d="m106 83 53-22m61 7 31 13 74 2m76 17 28 1M142 104h80" fill="none" stroke="#e5f341" stroke-width="2.5"/>
+      <g fill="#111317" stroke="#e5f341" stroke-width="2">
+        <circle cx="110" cy="107" r="23"/><circle cx="340" cy="107" r="23"/>
+      </g>
+      <g fill="none" stroke="#5b605d" stroke-width="2">
+        <circle cx="110" cy="107" r="13"/><circle cx="340" cy="107" r="13"/>
+        <path d="M110 96v22m-11-11h22m219-11v22m-11-11h22"/>
+      </g>
+    </g>
+    <path d="M0 261h1040" stroke="#e5f341" stroke-width="4"/>
+  </g>
+  <rect x=".5" y=".5" width="1039" height="263" rx="16" fill="none" stroke="#353941"/>
+</svg>
